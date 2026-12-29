@@ -393,33 +393,26 @@
 
   /* ---------- Research ---------- */
   .research-panel{
-    margin-top:clamp(52px,7vh,76px);background:var(--paper);
-    border:2px solid var(--ink);box-shadow:10px 10px 0 var(--ink);
-    padding:clamp(32px,4.5vw,58px);
+    margin-top:clamp(36px,5vh,48px);background:var(--paper);
+    border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);
+    padding:clamp(26px,3.5vw,40px);
   }
-  .research-lede{margin:0;font-size:clamp(19px,2.2vw,26px);line-height:1.55;font-weight:500;max-width:42em}
+  .research-lede{margin:0;font-size:clamp(18px,2vw,22px);line-height:1.5;font-weight:500;max-width:38em}
   .research-lede strong{background:var(--lime);padding:0 .14em}
-  .topics{margin-top:44px;border-top:2px solid var(--ink)}
+  .topics{margin-top:28px;border-top:2px solid var(--ink)}
   .topic{
-    display:grid;grid-template-columns:64px minmax(0,.9fr) minmax(0,1.1fr);
-    gap:18px 40px;padding:28px 6px;border-bottom:1px solid var(--line);align-items:baseline;
+    display:grid;grid-template-columns:48px minmax(0,.85fr) minmax(0,1.15fr);
+    gap:12px 32px;padding:16px 6px;border-bottom:1px solid var(--line);align-items:baseline;
     transition:background .18s ease;
   }
+  .topic:last-child{border-bottom:0;padding-bottom:4px}
   @media (hover:hover){ .topic:hover{background:var(--cream)} }
-  .topic .no{font-family:"JetBrains Mono",monospace;font-size:13px;font-weight:700;color:var(--faint)}
+  .topic .no{font-family:"JetBrains Mono",monospace;font-size:12.5px;font-weight:700;color:var(--faint)}
   .topic h3{
     margin:0;font-family:"Clash Display","Archivo",sans-serif;font-weight:600;
-    font-size:clamp(1.5rem,2.8vw,2.3rem);line-height:1.05;text-transform:uppercase;
+    font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.1;text-transform:uppercase;
   }
-  .topic p{margin:0;color:var(--muted);line-height:1.68}
-  .research-foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;margin-top:40px}
-  .research-foot h4{
-    margin:0 0 13px;font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;
-    letter-spacing:.13em;text-transform:uppercase;
-  }
-  .research-foot h4 b{background:var(--lime);padding:2px 7px}
-  .research-foot p{margin:0;color:var(--muted);line-height:1.7}
-  .research-foot a{font-weight:700;text-underline-offset:4px}
+  .topic p{margin:0;color:var(--muted);line-height:1.5;font-size:16px}
 
   /* ---------- Experience ---------- */
   .timeline{margin-top:clamp(52px,7vh,76px);border-top:2px solid var(--ink)}
@@ -528,9 +521,8 @@
     .pv-building{height:112px}
     .band{grid-template-columns:minmax(0,1fr);gap:16px;padding:26px 22px}
     .band-tools{grid-column:auto;gap:9px 20px}
-    .topic{grid-template-columns:44px minmax(0,1fr);gap:14px 18px}
+    .topic{grid-template-columns:36px minmax(0,1fr);gap:6px 14px;padding:14px 2px}
     .topic p{grid-column:2}
-    .research-foot{grid-template-columns:minmax(0,1fr)}
     .job{grid-template-columns:minmax(0,1fr);gap:14px}
     .contact-grid{grid-template-columns:minmax(0,1fr)}
     .contact-actions{min-width:0}
@@ -556,7 +548,7 @@
     <nav class="links" aria-label="Sections">
       <a href="#work">Work</a>
       <a href="#stack">Stack</a>
-      <a href="#research">Research</a>
+      <a href="#research">Future</a>
       <a href="#contact">Contact</a>
     </nav>
     <span class="nav-place">FAISALABAD, PK</span>
@@ -792,55 +784,45 @@
               <li>Python</li><li>Machine Learning</li><li>PyTorch</li><li>AI Agents</li>
             </ul>
           </div>
-          <p class="band-what">For my MS research in intelligent, responsible systems.</p>
+          <p class="band-what">For my MS and my future work in intelligent, responsible systems.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 03 Research -->
+  <!-- 03 Future goal -->
   <section class="section" id="research">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <span class="label"><b>03</b> / Research</span>
-          <h2>For <span class="hl">professors.</span></h2>
+          <span class="label"><b>03</b> / Future goal</span>
+          <h2>Where I want to <span class="hl">go next.</span></h2>
         </div>
-        <p class="lede">I work on ERP systems. Every day I see what bad data does to real accounts. For my MS, I want to study how enterprise data is checked and trusted before any AI system uses it.</p>
+        <p class="lede">In my MS, I want to study how enterprise data is checked before AI uses it. That is the direction I am building toward.</p>
       </div>
 
       <div class="research-panel reveal">
-        <p class="research-lede">ERP taught me one thing. Bad data breaks the whole account. AI only works when the data under it is <strong>clean, checked and explainable.</strong> That bridge, from ERP records to intelligent systems, is where I want to do research.</p>
+        <p class="research-lede">My work today is ERP data. Next, I want to learn how data that is <strong>clean, checked and explainable</strong> makes intelligent systems safer.</p>
         <div class="topics">
           <div class="topic">
             <span class="no">01</span>
             <h3>Data quality</h3>
-            <p>Finding errors in ERP records before they reach reports and decisions. My daily work is full of these cases, from duplicate masters to unbalanced documents.</p>
+            <p>How errors in ERP records are caught before reports.</p>
           </div>
           <div class="topic">
             <span class="no">02</span>
             <h3>Validation</h3>
-            <p>Checks before posting. Rules that stop a wrong document at the door, not after it hits the ledger. I build these rules in PL/SQL today.</p>
+            <p>Checks that stop wrong documents early.</p>
           </div>
           <div class="topic">
             <span class="no">03</span>
             <h3>Responsible AI</h3>
-            <p>Trustworthy AI in enterprise systems. AI that works on checked data, shows its reasons, and leaves an audit trail a finance team can follow.</p>
+            <p>Checked data, clear reasons and an audit trail.</p>
           </div>
           <div class="topic">
             <span class="no">04</span>
             <h3>ERP to intelligent systems</h3>
-            <p>The bridge itself. How validated ERP data, the kind my posting engine produces, becomes safe input for forecasting, anomaly detection and decision support.</p>
-          </div>
-        </div>
-        <div class="research-foot">
-          <div>
-            <h4><b>Currently learning</b></h4>
-            <p>Python and Machine Learning. Study topics for now, not work skills. Certificates will be added here when earned.</p>
-          </div>
-          <div>
-            <h4><b>Background</b></h4>
-            <p>BSCS, University of Agriculture Faisalabad, completed 2026. Software Engineer working on Oracle APEX ERP systems. Reach me at <a href="mailto:arhamm.web@gmail.com">arhamm.web@gmail.com</a>.</p>
+            <p>Safe input for forecasting and decisions.</p>
           </div>
         </div>
       </div>
