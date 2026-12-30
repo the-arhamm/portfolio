@@ -415,7 +415,7 @@
   .topic p{margin:0;color:var(--muted);line-height:1.5;font-size:16px}
 
   /* ---------- Experience ---------- */
-  .timeline{margin-top:clamp(52px,7vh,76px);border-top:2px solid var(--ink)}
+  .timeline{margin-top:34px;border-top:2px solid var(--ink)}
   .job{
     display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px 52px;
     padding:clamp(30px,4vh,44px) 6px;border-bottom:1px solid var(--line);align-items:start;
@@ -476,6 +476,17 @@
   }
   #toast.show{opacity:1;transform:translate(-50%,0)}
 
+  /* Plainer, uneven sections */
+  .plain-head{max-width:42em}
+  .plain-head h2{margin:0;font-family:"Clash Display","Archivo",sans-serif;font-weight:600;font-size:clamp(2.2rem,4.5vw,3.6rem);line-height:1.02;text-transform:uppercase}
+  .plain-head p{margin:18px 0 0;color:var(--muted);line-height:1.7}
+  .future-text{max-width:44em;margin-top:8px}
+  .future-text p{margin:0 0 18px;color:var(--muted);line-height:1.75;font-size:18px}
+  .future-text p strong{color:var(--ink)}
+  .future-list{list-style:none;margin:26px 0 0;padding:0}
+  .future-list li{padding:13px 0;border-top:1px solid var(--line);color:var(--muted);line-height:1.6}
+  .future-list li b{color:var(--ink)}
+  .exp-head h2{margin:0;font-family:"Clash Display","Archivo",sans-serif;font-weight:600;font-size:clamp(2rem,3.6vw,3rem);line-height:1.05;text-transform:uppercase}
   .reveal{opacity:1;transform:none}
   .wrap>* ,.project-grid>* ,.stack-flow>* ,.timeline>*{min-width:0}
 
@@ -547,7 +558,7 @@
     <a class="brand" href="#top"><i aria-hidden="true"></i>ARHAM NAEEM</a>
     <nav class="links" aria-label="Sections">
       <a href="#work">Work</a>
-      <a href="#stack">Stack</a>
+      <a href="#stack">Tools</a>
       <a href="#research">Future</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -592,15 +603,12 @@
     </div>
   </div>
 
-  <!-- 01 Selected work -->
+  <!-- Work -->
   <section class="section" id="work">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <span class="label"><b>01</b> / Selected work</span>
-          <h2>Systems I built <span class="hl">end to end.</span></h2>
-        </div>
-        <p class="lede">One flagship ERP from my daily work, and two web projects that are live with open code. The same rule in all three: check the data before you trust it.</p>
+      <div class="plain-head reveal">
+        <h2>Work</h2>
+        <p>This is the ERP system I work on every day, plus two smaller web projects. Both web projects are live and the code is on GitHub.</p>
       </div>
 
       <article class="erp-card reveal">
@@ -610,16 +618,16 @@
         </div>
         <div class="erp-grid">
           <div class="erp-copy">
-            <h3>One system.<br>Six modules.<br>One ledger.</h3>
+            <h3>Oracle APEX ERP system</h3>
             <p>Most business software lets a half finished document disturb the accounts. This system does the opposite. <strong>A draft has no effect on the books.</strong> Only on Post do the PL/SQL packages validate the document, number it, write balanced debit and credit, update stock and allocate payments.</p>
             <p>Every screen posts through the same code path. A rule is written once. It behaves the same everywhere, so reports match the documents.</p>
             <ul class="modules">
-              <li><span>01</span>Sales</li>
-              <li><span>02</span>Purchases</li>
-              <li><span>03</span>Inventory</li>
-              <li><span>04</span>Finance</li>
-              <li><span>05</span>Masters</li>
-              <li><span>06</span>Reports</li>
+              <li>Sales</li>
+              <li>Purchases</li>
+              <li>Inventory</li>
+              <li>Finance</li>
+              <li>Masters</li>
+              <li>Reports</li>
             </ul>
             <div class="erp-actions">
               <a class="btn dark" href="#erp-case">Read the case study ↓</a>
@@ -634,29 +642,25 @@
       </article>
 
       <div class="case-flow reveal" id="erp-case">
-        <span class="label">Case study / How a document moves</span>
-        <h3>Draft. Validate. Post. <span class="hl">Ledger.</span></h3>
+        <span class="label">Case study</span>
+        <h3>How posting <span class="hl">works</span></h3>
         <div class="flow-steps">
           <div class="flow-step">
-            <span class="no">01</span>
             <h4>Draft</h4>
             <p>Create and edit freely. Nothing touches the books yet, so users prepare work safely.</p>
           </div>
           <span class="flow-arr" aria-hidden="true">→</span>
           <div class="flow-step">
-            <span class="no">02</span>
             <h4>Validate</h4>
             <p>PL/SQL packages check the document before anything is written. Wrong entries stop at the door.</p>
           </div>
           <span class="flow-arr" aria-hidden="true">→</span>
           <div class="flow-step hot">
-            <span class="no">03</span>
             <h4>Post</h4>
             <p>One step writes balanced debit and credit, updates stock at average cost and allocates payments.</p>
           </div>
           <span class="flow-arr" aria-hidden="true">→</span>
           <div class="flow-step">
-            <span class="no">04</span>
             <h4>Ledger</h4>
             <p>Ledgers, trial balance and profit and loss come from the same posted lines. Reports match documents.</p>
           </div>
@@ -719,125 +723,96 @@
     </div>
   </section>
 
-  <!-- 02 Stack -->
+  <!-- Tools -->
   <section class="section alt" id="stack">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <span class="label"><b>02</b> / Stack by layer</span>
-          <h2>How a request <span class="hl">moves down.</span></h2>
-        </div>
-        <p class="lede">My stack is not a bag of logos. It is one path. A screen takes the entry, rules check it, the database keeps it, reports read it back, and the server runs it all.</p>
+      <div class="plain-head reveal">
+        <h2>Tools I use</h2>
+        <p>These are the tools I use in my day to day work. I have grouped them by what they do in the system, from the screen the user sees to the server it runs on.</p>
       </div>
 
       <div class="stack-flow">
         <div class="band reveal">
-          <div class="band-layer"><span class="no">01</span><h3>Screen</h3></div>
-          <p class="band-what">What the user sees and touches. Entry screens, grids and instant checks in the browser before anything is saved.</p>
+          <div class="band-layer"><h3>Screen</h3></div>
+          <p class="band-what">The screens users work on. This is where they enter data and see basic checks before saving.</p>
           <ul class="band-tools">
             <li>Oracle APEX</li><li>Interactive Grids</li><li>Dynamic Actions</li>
             <li>JavaScript</li><li>HTML</li><li>CSS</li>
           </ul>
         </div>
-        <div class="band-arrow" aria-hidden="true"><span class="arr">↓</span><span>Entry goes to the rules</span></div>
+        <div class="band-arrow" aria-hidden="true"><span class="arr">↓</span><span>then</span></div>
 
         <div class="band reveal">
-          <div class="band-layer"><span class="no">02</span><h3>Rules</h3></div>
-          <p class="band-what">The business logic. Validation and posting live in packages, written once and shared by every screen.</p>
+          <div class="band-layer"><h3>Rules</h3></div>
+          <p class="band-what">The business rules. Validation and posting are written in PL/SQL packages, so every screen follows the same rules.</p>
           <ul class="band-tools">
             <li>PL/SQL packages</li><li>Validation</li><li>Posting engine</li>
           </ul>
         </div>
-        <div class="band-arrow" aria-hidden="true"><span class="arr">↓</span><span>Checked data is stored</span></div>
+        <div class="band-arrow" aria-hidden="true"><span class="arr">↓</span><span>then</span></div>
 
         <div class="band reveal">
-          <div class="band-layer"><span class="no">03</span><h3>Data</h3></div>
-          <p class="band-what">Where the truth sits. Documents, ledger lines and stock, kept consistent by the database itself.</p>
+          <div class="band-layer"><h3>Data</h3></div>
+          <p class="band-what">This is where the records are stored. Documents, ledger lines and stock all sit in the Oracle database.</p>
           <ul class="band-tools">
             <li>Oracle Database</li><li>SQL</li>
           </ul>
         </div>
-        <div class="band-arrow" aria-hidden="true"><span class="arr">↓</span><span>Posted lines become output</span></div>
+        <div class="band-arrow" aria-hidden="true"><span class="arr">↓</span><span>then</span></div>
 
         <div class="band reveal">
-          <div class="band-layer"><span class="no">04</span><h3>Output</h3></div>
-          <p class="band-what">What people read and print. Dashboards for the day, ledgers and statements for the record.</p>
+          <div class="band-layer"><h3>Output</h3></div>
+          <p class="band-what">Reports and printouts. Dashboards, ledgers, receipts and vouchers come from the posted data.</p>
           <ul class="band-tools">
             <li>JasperReports</li><li>Dashboards</li><li>Receipts and vouchers</li><li>Ledger reports</li>
           </ul>
         </div>
-        <div class="band-arrow" aria-hidden="true"><span class="arr">↓</span><span>All of it runs on</span></div>
+        <div class="band-arrow" aria-hidden="true"><span class="arr">↓</span><span>runs on</span></div>
 
         <div class="band reveal">
-          <div class="band-layer"><span class="no">05</span><h3>Run</h3></div>
-          <p class="band-what">The ground it stands on. The application server that serves APEX, and version control for every change.</p>
+          <div class="band-layer"><h3>Run</h3></div>
+          <p class="band-what">Apache Tomcat runs the application. I use Git and GitHub to keep track of changes.</p>
           <ul class="band-tools">
             <li>Apache Tomcat</li><li>Git</li><li>GitHub</li>
           </ul>
         </div>
 
         <div class="band learning reveal">
-          <div class="band-layer"><span class="no">06</span><h3>Next</h3></div>
+          <div class="band-layer"><h3>Learning</h3></div>
           <div>
             <p class="band-what" style="font-weight:700;color:var(--ink)">Where I am heading</p>
             <ul class="band-tools" style="margin-top:14px">
               <li>Python</li><li>Machine Learning</li><li>PyTorch</li><li>AI Agents</li>
             </ul>
           </div>
-          <p class="band-what">For my MS and my future work in intelligent, responsible systems.</p>
+          <p class="band-what">I am learning these for my MS studies and for future work with intelligent systems.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 03 Future goal -->
+  <!-- Future goal -->
   <section class="section" id="research">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <span class="label"><b>03</b> / Future goal</span>
-          <h2>Where I want to <span class="hl">go next.</span></h2>
-        </div>
-        <p class="lede">In my MS, I want to study how enterprise data is checked before AI uses it. That is the direction I am building toward.</p>
-      </div>
-
-      <div class="research-panel reveal">
-        <p class="research-lede">My work today is ERP data. Next, I want to learn how data that is <strong>clean, checked and explainable</strong> makes intelligent systems safer.</p>
-        <div class="topics">
-          <div class="topic">
-            <span class="no">01</span>
-            <h3>Data quality</h3>
-            <p>How errors in ERP records are caught before reports.</p>
-          </div>
-          <div class="topic">
-            <span class="no">02</span>
-            <h3>Validation</h3>
-            <p>Checks that stop wrong documents early.</p>
-          </div>
-          <div class="topic">
-            <span class="no">03</span>
-            <h3>Responsible AI</h3>
-            <p>Checked data, clear reasons and an audit trail.</p>
-          </div>
-          <div class="topic">
-            <span class="no">04</span>
-            <h3>ERP to intelligent systems</h3>
-            <p>Safe input for forecasting and decisions.</p>
-          </div>
-        </div>
+      <div class="future-text reveal">
+        <h2 style="margin:0 0 22px;font-family:'Clash Display','Archivo',sans-serif;font-weight:600;font-size:clamp(2rem,3.6vw,3rem);line-height:1.05;text-transform:uppercase">Future goal</h2>
+        <p>Right now I work with ERP data. For my MS, I want to study how enterprise data is checked before it is used by AI systems. If the data going in is wrong, the result will also be wrong, no matter how good the model is.</p>
+        <p>That is why I am interested in <strong>data quality, validation and responsible AI</strong>. My ERP work has taught me how much damage one wrong entry can do to reports. I want to learn how the same checks can make intelligent systems safer and easier to explain.</p>
+        <ul class="future-list">
+          <li><b>Data quality.</b> How errors in ERP records are caught before they reach reports.</li>
+          <li><b>Validation.</b> Checks that stop wrong documents early, before posting.</li>
+          <li><b>Responsible AI.</b> Checked data, clear reasons for a result, and an audit trail.</li>
+          <li><b>ERP and intelligent systems.</b> Using clean ERP data as safe input for forecasting and decisions.</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- 04 Experience -->
+  <!-- Experience -->
   <section class="section alt" id="experience">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <span class="label"><b>04</b> / Experience</span>
-          <h2>Where I have <span class="hl">worked.</span></h2>
-        </div>
-        <p class="lede">From SQL intern to ERP developer. Each step moved closer to the data, and to the rules that keep it clean.</p>
+      <div class="exp-head reveal">
+        <h2>Experience</h2>
       </div>
 
       <div class="timeline">
@@ -886,8 +861,8 @@
 <!-- Contact -->
 <footer class="contact" id="contact">
   <div class="wrap">
-    <span class="label"><b>05</b> / Contact · Faisalabad, Pakistan</span>
-    <h2>Let us build<br><span class="hl">clean systems.</span></h2>
+    <span class="label">Faisalabad, Pakistan</span>
+    <h2>Get in <span class="hl">touch</span></h2>
     <div class="contact-grid">
       <div>
         <p>The fastest way to reach me is email. Click the address to copy it. My code is on GitHub and my work history is on LinkedIn.</p>
