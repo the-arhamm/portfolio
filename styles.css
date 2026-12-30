@@ -505,3 +505,9 @@
     .reveal{opacity:1;transform:none;transition:none}
     *{transition:none !important}
   }
+
+/* Button feel */
+a,button{transition:transform .15s ease,background-color .15s ease,color .15s ease,box-shadow .15s ease}
+a:active,button:active{transform:translateY(1px) scale(.98)}
+a:focus-visible,button:focus-visible{outline:3px solid #c6f16d;outline-offset:3px}
+@media (hover:hover){a:hover,button:hover{transform:translateY(-1px)}}
